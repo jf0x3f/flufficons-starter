@@ -1,0 +1,27 @@
+name: Request a Starter icon
+description: Suggest an icon for the free Flufficons Starter.
+title: "[Icon request]: "
+labels: ["icon request"]
+body:
+  - type: input
+    id: icon
+    attributes:
+      label: Icon name
+      description: What should the icon represent?
+      placeholder: Calendar reminder
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case
+      description: Where would you use this icon?
+    validations:
+      required: true
+  - type: textarea
+    id: motion
+    attributes:
+      label: Motion idea
+      description: Describe a short, quiet motion that fits the icon.
+    validations:
+      required: false

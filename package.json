@@ -1,0 +1,8 @@
+{
+  "name": "flufficons-starter-workspace",
+  "private": true,
+  "description": "Free Starter package distributions for Flufficons",
+  "workspaces": [
+    "packages/*"
+  ]
+}

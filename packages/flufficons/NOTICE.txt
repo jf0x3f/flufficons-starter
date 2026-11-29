@@ -1,0 +1,16 @@
+Flufficons starter components
+
+Flufficons provides the animation, visual finishes, stereo foley and framework integrations. Original vector artwork retains the following upstream licenses.
+
+Phosphor
+Copyright (c) 2023 Phosphor Icons
+https://github.com/phosphor-icons/core
+See licenses/phosphor-MIT.txt.
+
+Material Symbols
+Google
+https://github.com/google/material-design-icons
+See licenses/material-symbols-Apache-2.0.txt.
+
+Vector data distributed by Iconify.
+https://github.com/iconify/icon-sets

@@ -1,0 +1,702 @@
+[
+  {
+    "slug": "ph-rocket-launch",
+    "path": "rocket-launch",
+    "name": "RocketLaunch",
+    "family": "Phosphor",
+    "pack": "travel"
+  },
+  {
+    "slug": "ph-bell-ringing",
+    "path": "bell",
+    "name": "Bell",
+    "family": "Phosphor",
+    "pack": "communication"
+  },
+  {
+    "slug": "ph-heart",
+    "path": "heart",
+    "name": "Heart",
+    "family": "Phosphor",
+    "pack": "health"
+  },
+  {
+    "slug": "ph-paper-plane-tilt",
+    "path": "paper-plane",
+    "name": "PaperPlane",
+    "family": "Phosphor",
+    "pack": "communication"
+  },
+  {
+    "slug": "ph-lightning",
+    "path": "lightning",
+    "name": "Lightning",
+    "family": "Phosphor",
+    "pack": "nature"
+  },
+  {
+    "slug": "ph-camera",
+    "path": "camera",
+    "name": "Camera",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-globe",
+    "path": "globe",
+    "name": "Globe",
+    "family": "Phosphor",
+    "pack": "travel"
+  },
+  {
+    "slug": "ph-music-notes",
+    "path": "music-notes",
+    "name": "MusicNotes",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-chat-circle-dots",
+    "path": "chat-bubble",
+    "name": "ChatBubble",
+    "family": "Phosphor",
+    "pack": "communication"
+  },
+  {
+    "slug": "ph-aperture",
+    "path": "aperture",
+    "name": "Aperture",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-shopping-bag",
+    "path": "shopping-bag",
+    "name": "ShoppingBag",
+    "family": "Phosphor",
+    "pack": "commerce"
+  },
+  {
+    "slug": "ph-cursor-click",
+    "path": "cursor-click",
+    "name": "CursorClick",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-sparkle",
+    "path": "sparkle",
+    "name": "Sparkle",
+    "family": "Phosphor",
+    "pack": "design"
+  },
+  {
+    "slug": "ph-map-pin",
+    "path": "map-pin",
+    "name": "MapPin",
+    "family": "Phosphor",
+    "pack": "travel"
+  },
+  {
+    "slug": "ph-headphones",
+    "path": "headphones",
+    "name": "Headphones",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-lock-key",
+    "path": "lock-key",
+    "name": "LockKey",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-calendar-check",
+    "path": "calendar-check",
+    "name": "CalendarCheck",
+    "family": "Phosphor",
+    "pack": "files"
+  },
+  {
+    "slug": "ph-coffee",
+    "path": "coffee",
+    "name": "Coffee",
+    "family": "Phosphor",
+    "pack": "lifestyle"
+  },
+  {
+    "slug": "ph-cloud-sun",
+    "path": "cloud-sun",
+    "name": "CloudSun",
+    "family": "Phosphor",
+    "pack": "nature"
+  },
+  {
+    "slug": "ph-palette",
+    "path": "palette",
+    "name": "Palette",
+    "family": "Phosphor",
+    "pack": "design"
+  },
+  {
+    "slug": "ph-game-controller",
+    "path": "game-controller",
+    "name": "GameController",
+    "family": "Phosphor",
+    "pack": "lifestyle"
+  },
+  {
+    "slug": "ph-wallet",
+    "path": "wallet",
+    "name": "Wallet",
+    "family": "Phosphor",
+    "pack": "commerce"
+  },
+  {
+    "slug": "ph-leaf",
+    "path": "leaf",
+    "name": "Leaf",
+    "family": "Phosphor",
+    "pack": "nature"
+  },
+  {
+    "slug": "ph-book-open",
+    "path": "book-open",
+    "name": "BookOpen",
+    "family": "Phosphor",
+    "pack": "files"
+  },
+  {
+    "slug": "ph-gear-six",
+    "path": "gear",
+    "name": "Gear",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ms-ecg",
+    "path": "ecg",
+    "name": "Ecg",
+    "family": "Material Symbols",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-house",
+    "path": "house",
+    "name": "House",
+    "family": "Phosphor",
+    "pack": "lifestyle"
+  },
+  {
+    "slug": "ph-magnifying-glass",
+    "path": "magnifying-glass",
+    "name": "MagnifyingGlass",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-sliders-horizontal",
+    "path": "sliders-horizontal",
+    "name": "SlidersHorizontal",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-list",
+    "path": "list",
+    "name": "List",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-funnel",
+    "path": "funnel",
+    "name": "Funnel",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-arrow-right",
+    "path": "arrow-right",
+    "name": "ArrowRight",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-arrows-clockwise",
+    "path": "arrows-clockwise",
+    "name": "ArrowsClockwise",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-check-circle",
+    "path": "check-circle",
+    "name": "CheckCircle",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-x-circle",
+    "path": "x-circle",
+    "name": "XCircle",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-copy",
+    "path": "copy",
+    "name": "Copy",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-link",
+    "path": "link",
+    "name": "Link",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-trash",
+    "path": "trash",
+    "name": "Trash",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-download",
+    "path": "download",
+    "name": "Download",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-upload",
+    "path": "upload",
+    "name": "Upload",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-bookmark-simple",
+    "path": "bookmark-simple",
+    "name": "BookmarkSimple",
+    "family": "Phosphor",
+    "pack": "files"
+  },
+  {
+    "slug": "ph-share-network",
+    "path": "share-network",
+    "name": "ShareNetwork",
+    "family": "Phosphor",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-envelope-open",
+    "path": "envelope-open",
+    "name": "EnvelopeOpen",
+    "family": "Phosphor",
+    "pack": "communication"
+  },
+  {
+    "slug": "ph-phone-call",
+    "path": "phone-call",
+    "name": "PhoneCall",
+    "family": "Phosphor",
+    "pack": "communication"
+  },
+  {
+    "slug": "ph-megaphone",
+    "path": "megaphone",
+    "name": "Megaphone",
+    "family": "Phosphor",
+    "pack": "communication"
+  },
+  {
+    "slug": "ph-user-circle",
+    "path": "user-circle",
+    "name": "UserCircle",
+    "family": "Phosphor",
+    "pack": "people"
+  },
+  {
+    "slug": "ph-users-three",
+    "path": "users-three",
+    "name": "UsersThree",
+    "family": "Phosphor",
+    "pack": "people"
+  },
+  {
+    "slug": "ph-hand-waving",
+    "path": "hand-waving",
+    "name": "HandWaving",
+    "family": "Phosphor",
+    "pack": "people"
+  },
+  {
+    "slug": "ph-thumbs-up",
+    "path": "thumbs-up",
+    "name": "ThumbsUp",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-smiley",
+    "path": "smiley",
+    "name": "Smiley",
+    "family": "Phosphor",
+    "pack": "people"
+  },
+  {
+    "slug": "ph-play-circle",
+    "path": "play-circle",
+    "name": "PlayCircle",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-pause-circle",
+    "path": "pause-circle",
+    "name": "PauseCircle",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-speaker-high",
+    "path": "speaker-high",
+    "name": "SpeakerHigh",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-video-camera",
+    "path": "video-camera",
+    "name": "VideoCamera",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-microphone",
+    "path": "microphone",
+    "name": "Microphone",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-image",
+    "path": "image",
+    "name": "Image",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-film-strip",
+    "path": "film-strip",
+    "name": "FilmStrip",
+    "family": "Phosphor",
+    "pack": "media"
+  },
+  {
+    "slug": "ph-shopping-cart",
+    "path": "shopping-cart",
+    "name": "ShoppingCart",
+    "family": "Phosphor",
+    "pack": "commerce"
+  },
+  {
+    "slug": "ph-credit-card",
+    "path": "credit-card",
+    "name": "CreditCard",
+    "family": "Phosphor",
+    "pack": "commerce"
+  },
+  {
+    "slug": "ph-receipt",
+    "path": "receipt",
+    "name": "Receipt",
+    "family": "Phosphor",
+    "pack": "files"
+  },
+  {
+    "slug": "ph-tag",
+    "path": "tag",
+    "name": "Tag",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-package",
+    "path": "package",
+    "name": "Package",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-gift",
+    "path": "gift",
+    "name": "Gift",
+    "family": "Phosphor",
+    "pack": "commerce"
+  },
+  {
+    "slug": "ph-storefront",
+    "path": "storefront",
+    "name": "Storefront",
+    "family": "Phosphor",
+    "pack": "commerce"
+  },
+  {
+    "slug": "ph-coins",
+    "path": "coins",
+    "name": "Coins",
+    "family": "Phosphor",
+    "pack": "commerce"
+  },
+  {
+    "slug": "ph-chart-bar",
+    "path": "chart-bar",
+    "name": "ChartBar",
+    "family": "Phosphor",
+    "pack": "commerce"
+  },
+  {
+    "slug": "ph-compass",
+    "path": "compass",
+    "name": "Compass",
+    "family": "Phosphor",
+    "pack": "travel"
+  },
+  {
+    "slug": "ph-bicycle",
+    "path": "bicycle",
+    "name": "Bicycle",
+    "family": "Phosphor",
+    "pack": "travel"
+  },
+  {
+    "slug": "ph-airplane",
+    "path": "airplane",
+    "name": "Airplane",
+    "family": "Phosphor",
+    "pack": "travel"
+  },
+  {
+    "slug": "ph-train",
+    "path": "train",
+    "name": "Train",
+    "family": "Phosphor",
+    "pack": "travel"
+  },
+  {
+    "slug": "ph-car",
+    "path": "car",
+    "name": "Car",
+    "family": "Phosphor",
+    "pack": "travel"
+  },
+  {
+    "slug": "ph-suitcase",
+    "path": "suitcase",
+    "name": "Suitcase",
+    "family": "Phosphor",
+    "pack": "travel"
+  },
+  {
+    "slug": "ph-desktop",
+    "path": "desktop",
+    "name": "Desktop",
+    "family": "Phosphor",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-device-mobile",
+    "path": "device-mobile",
+    "name": "DeviceMobile",
+    "family": "Phosphor",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-wifi-high",
+    "path": "wifi-high",
+    "name": "WiFiHigh",
+    "family": "Phosphor",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-battery-charging",
+    "path": "battery-charging",
+    "name": "BatteryCharging",
+    "family": "Phosphor",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-database",
+    "path": "database",
+    "name": "Database",
+    "family": "Phosphor",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-code",
+    "path": "code",
+    "name": "Code",
+    "family": "Phosphor",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-keyboard",
+    "path": "keyboard",
+    "name": "Keyboard",
+    "family": "Phosphor",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-plug",
+    "path": "plug",
+    "name": "Plug",
+    "family": "Phosphor",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-folder",
+    "path": "folder",
+    "name": "Folder",
+    "family": "Phosphor",
+    "pack": "files"
+  },
+  {
+    "slug": "ph-file-text",
+    "path": "file-text",
+    "name": "FileText",
+    "family": "Phosphor",
+    "pack": "files"
+  },
+  {
+    "slug": "ph-clipboard-text",
+    "path": "clipboard-text",
+    "name": "ClipboardText",
+    "family": "Phosphor",
+    "pack": "files"
+  },
+  {
+    "slug": "ph-notebook",
+    "path": "notebook",
+    "name": "Notebook",
+    "family": "Phosphor",
+    "pack": "files"
+  },
+  {
+    "slug": "ph-pencil-ruler",
+    "path": "pencil-ruler",
+    "name": "PencilRuler",
+    "family": "Phosphor",
+    "pack": "design"
+  },
+  {
+    "slug": "ph-paint-brush",
+    "path": "paint-brush",
+    "name": "PaintBrush",
+    "family": "Phosphor",
+    "pack": "design"
+  },
+  {
+    "slug": "ph-scissors",
+    "path": "scissors",
+    "name": "Scissors",
+    "family": "Phosphor",
+    "pack": "design"
+  },
+  {
+    "slug": "ph-stack",
+    "path": "stack",
+    "name": "Stack",
+    "family": "Phosphor",
+    "pack": "design"
+  },
+  {
+    "slug": "ph-magic-wand",
+    "path": "magic-wand",
+    "name": "MagicWand",
+    "family": "Phosphor",
+    "pack": "interface"
+  },
+  {
+    "slug": "ph-sun-horizon",
+    "path": "sun-horizon",
+    "name": "SunHorizon",
+    "family": "Phosphor",
+    "pack": "nature"
+  },
+  {
+    "slug": "ph-drop",
+    "path": "drop",
+    "name": "Drop",
+    "family": "Phosphor",
+    "pack": "nature"
+  },
+  {
+    "slug": "ph-flower",
+    "path": "flower",
+    "name": "Flower",
+    "family": "Phosphor",
+    "pack": "nature"
+  },
+  {
+    "slug": "ph-fire",
+    "path": "fire",
+    "name": "Fire",
+    "family": "Phosphor",
+    "pack": "nature"
+  },
+  {
+    "slug": "ph-first-aid-kit",
+    "path": "first-aid-kit",
+    "name": "FirstAidKit",
+    "family": "Phosphor",
+    "pack": "health"
+  },
+  {
+    "slug": "ph-pill",
+    "path": "pill",
+    "name": "Pill",
+    "family": "Phosphor",
+    "pack": "health"
+  },
+  {
+    "slug": "ph-stethoscope",
+    "path": "stethoscope",
+    "name": "Stethoscope",
+    "family": "Phosphor",
+    "pack": "health"
+  },
+  {
+    "slug": "ph-trophy",
+    "path": "trophy",
+    "name": "Trophy",
+    "family": "Phosphor",
+    "pack": "lifestyle"
+  },
+  {
+    "slug": "ph-pizza",
+    "path": "pizza",
+    "name": "Pizza",
+    "family": "Phosphor",
+    "pack": "lifestyle"
+  },
+  {
+    "slug": "ph-lightbulb",
+    "path": "lightbulb",
+    "name": "Lightbulb",
+    "family": "Phosphor",
+    "pack": "technology"
+  },
+  {
+    "slug": "ph-wrench",
+    "path": "wrench",
+    "name": "Wrench",
+    "family": "Phosphor",
+    "pack": "interface"
+  }
+]
